@@ -1,0 +1,2 @@
+# FreshSaver
+FreshSaver is an innovative solution designed to streamline food management, offering users a convenient way to monitor the freshness of their purchased food items, track expiration dates, and gain insights into their dietary habits. With its array of features, FreshSaver aims to revolutionize the way individuals interact with their food, ensuring optimal freshness and minimizing waste.
